@@ -1,0 +1,18 @@
+Coding freaks often called software developers or programmers are much like a machine nowadays, especially if we see there all day long routine. Sitting in front of computers for all day long and many a time all night long even is obviously not healthy from any aspect. And the worst effect is created by too much caffeine intake to ensure an active mind and then fast foods to avoid any extra waste of time. The lack of exercise and meditation is also an add on. But the point is that no one can survive like this for long. As a coding freak, you must also take care of your health for a long run independent activeness of your mind. Some of the tips to ensure your good health is compiled and listed below.
+<br><br><br>
+<strong>Get enough sleep:</strong><br>
+If you are not getting enough sleep then you should get alerted. Less sleep is associated with [risk factors such as obesity and high blood pressure](https://www.forbes.com/sites/brucelee/2019/01/16/study-how-less-than-6-hours-of-sleep-may-hurt-your-blood-vessels/#6f479b12189b). When talking about starting phase, not getting enough sleep often results in various [sleep deprivation symptoms](https://www.nectarsleep.com/p/sleep-deprivation/) such as depression and thinking inability. You must recharge your mind and your body with a proper and enough amount of comfortable sleep every night.
+<br><br><br>
+<strong>Check your bed:</strong><br>
+One of the major reasons of not getting enough sleep is your bed. If you feel you're not waking up fresh or you are not completing your [sleep cycle](https://www.nectarsleep.co.uk/p/sleep-cycle/) then you must consider changing your mattress. It is one most important aspect of our life but most of the people do not really focus on this. A person with a sitting job need to be very careful with their sitting and sleeping postures and a right mattress will help you maintain the same. You can buy affordable mattresses online but make sure to [compare mattress brands](https://www.dreamcloudsleep.com/compare) before you decide which one to buy.
+<br><br><br>
+<strong>Take frequent pauses:</strong><br>
+In between your hectic work schedule, never forget to take frequent pauses approximately after every 2 to 3 hours. You can go to a peaceful place or can spend time with your friends during this pause of 10 -20 minutes. Taking some healthy food or a power nap would also be helpful. The only thing is that you should try to maintain your energy in a healthy way.
+<br><br><br>
+<strong>Stay Fit:</strong><br>
+Take a proper and balanced diet. Try to break your meals into fragments of every 2 to 3 hours. This will help you in avoiding obesity, indigestion or inactivity during your hectic schedule. Everyday exercise or gym is also necessary. You can go for anything to stay fit, yoga, gym, aerobics or a morning walk with basic exercises. Never forget to do exercise regularly for a minimum of 20 minutes at least.
+<br><br><br>
+<strong>Stay away from your phone and your laptop:</strong><br>
+Keep your smartphone, laptop, desktop, TV or any other kind of screens off during your bedtime to avoid any kind of distractions. It is also necessary to ensure the health of your eyes. Try to have greenery in or around your room. Nature is good for your eyes. You can take help of soothing music if you are facing any sleep deficiency signs.  
+  
+Listed above are some of the tips for your health. You should also take care of some other basic factors like staying hydrated all day long, avoiding fast foods and restricting your caffeine intake. Never forget the old saying that your health is ultimately your only wealth.
